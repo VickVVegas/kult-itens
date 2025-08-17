@@ -1,0 +1,62 @@
+{
+  "id": "kult_itempiles_packs",
+  "title": "KULT — Packs de Itens (para Item Piles)",
+  "description": "Seis compêndios de Itens para uso com Item Piles em mesas estilo KULT (v12+). Conteúdo genérico e portátil.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "authors": [
+    {
+      "name": "Victoria + ChatGPT"
+    }
+  ],
+  "packs": [
+    {
+      "name": "weapons",
+      "label": "Armas (KULT)",
+      "path": "packs/weapons.db",
+      "type": "Item",
+      "private": false
+    },
+    {
+      "name": "market",
+      "label": "Mercado (KULT)",
+      "path": "packs/market.db",
+      "type": "Item",
+      "private": false
+    },
+    {
+      "name": "basics",
+      "label": "Básicos & Úteis (KULT)",
+      "path": "packs/basics.db",
+      "type": "Item",
+      "private": false
+    },
+    {
+      "name": "medical",
+      "label": "Médicos & Químicos (KULT)",
+      "path": "packs/medical.db",
+      "type": "Item",
+      "private": false
+    },
+    {
+      "name": "occult",
+      "label": "Ocultismo & Relíquias (KULT)",
+      "path": "packs/occult.db",
+      "type": "Item",
+      "private": false
+    },
+    {
+      "name": "tools",
+      "label": "Ferramentas & Sucata (KULT)",
+      "path": "packs/tools.db",
+      "type": "Item",
+      "private": false
+    }
+  ],
+  "url": "https://example.com",
+  "license": "CC-BY 4.0",
+  "flags": {}
+}
